@@ -39,6 +39,12 @@ const kAppLanguages = <AppLanguageOption>[
     code: 'EN',
   ),
   AppLanguageOption(
+    locale: Locale('ar'),
+    label: 'Arabic',
+    nativeLabel: 'العربية',
+    code: 'AR',
+  ),
+  AppLanguageOption(
     locale: Locale('ru'),
     label: 'Russian',
     nativeLabel: 'Русский',
